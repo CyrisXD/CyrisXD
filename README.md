@@ -27,11 +27,11 @@ These days most of my open-source work is tooling for AI agents: keeping them ru
 ## ✏️ &nbsp;Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Your Mac Is Quietly Turning Off Post-Quantum SSH. Here&#39;s the One-Line Fix.](https://sudolabs.nz/blog/macos-ssh-post-quantum-key-exchange-fix)
 - [Reply Hygiene: Clear AI Reply Accounts Out of X, Without Babysitting It](https://sudolabs.nz/blog/reply-hygiene-block-ai-reply-accounts-on-x)
 - [Gitview: See What Claude Is Doing to Your Repository, As It Happens](https://sudolabs.nz/blog/gitview-live-git-graph-for-claude-code)
 - [Pilot Light: Keep Your Agents Running With the MacBook Lid Closed](https://sudolabs.nz/blog/pilot-light-macbook-lid-closed-agents)
 - [Reverse Engineer Everything: the free alternatives the AI clone wave has produced so far](https://sudolabs.nz/blog/reverse-engineer-everything-free-alternatives-ai-clone-wave)
-- [Agent-notify: Let Your AI Agents Email You When It Matters](https://sudolabs.nz/blog/agent-notify-let-your-ai-agents-email-you-when-it-matters)
 <!-- BLOG-POST-LIST:END -->
 
 &nbsp;
