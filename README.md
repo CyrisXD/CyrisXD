@@ -27,11 +27,11 @@ These days most of my open-source work is tooling for AI agents: keeping them ru
 ## ✏️ &nbsp;Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Blood Tank: I Got Blood Lang Running on a PS5](https://sudolabs.nz/blog/blood-tank-blood-lang-on-ps5)
 - [MacOdus: Play Your Xbox PC Games on a Mac, From the Couch](https://sudolabs.nz/blog/macodus-xbox-pc-games-on-mac)
 - [Your Mac Is Quietly Turning Off Post-Quantum SSH. Here&#39;s the One-Line Fix.](https://sudolabs.nz/blog/macos-ssh-post-quantum-key-exchange-fix)
 - [Reply Hygiene: Clear AI Reply Accounts Out of X, Without Babysitting It](https://sudolabs.nz/blog/reply-hygiene-block-ai-reply-accounts-on-x)
 - [Gitview: See What Claude Is Doing to Your Repository, As It Happens](https://sudolabs.nz/blog/gitview-live-git-graph-for-claude-code)
-- [Pilot Light: Keep Your Agents Running With the MacBook Lid Closed](https://sudolabs.nz/blog/pilot-light-macbook-lid-closed-agents)
 <!-- BLOG-POST-LIST:END -->
 
 &nbsp;
